@@ -1,0 +1,1 @@
+"""Resume Reviewer Agent package (AgentCore-inspired scaffold)."""
